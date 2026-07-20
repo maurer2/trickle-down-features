@@ -3,8 +3,8 @@
 @import 'modern-normalize' layer(reset);
 
 @property --current-body-container-size {
-  syntax: '<ident>';
-  inherits: false;
+  syntax: '<custom-ident>';
+  inherits: true;
   initial-value: small;
 }
 
@@ -35,33 +35,22 @@
     font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
     font-weight: 400;
     font-synthesis: none;
-    font-size: 16px;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     background: var(--gray-light);
     color: var(--gray-dark);
     scrollbar-color: var(--gray-dark) var(--gray-light);
     scrollbar-width: thin;
-  }
-
-  body {
-    container-name: body;
+    container-name: root;
     container-type: inline-size;
   }
 
   .page {
-    --current-body-container-size: small;
-    --inner-width: min(var(--content-width), 100%);
+    --current-body-container-size: small; /* technically not necessary as it is the default set via @property */
+    --inner-width: min(100%, var(--content-width));
   }
 
-  /* https://www.cmuir.co.nz/post/container-query-units/ */
-  @container body (min-width: 0rem) {
-    .page {
-      --inner-width: min(var(--content-width), 100cqw);
-    }
-  }
-
-  @container body (min-width: 34rem) {
+  @container root (min-width: 34rem) {
     .page {
       --current-body-container-size: large;
     }

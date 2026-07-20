@@ -30,13 +30,6 @@
     gap: 1rem;
   }
 
-  @container body (inline-size > 34rem) {
-    .masthead {
-      grid-template-columns: 1fr max-content;
-      align-items: center;
-    }
-  }
-
   @container style(--current-body-container-size: large) {
     .masthead {
       grid-template-columns: 1fr max-content;
