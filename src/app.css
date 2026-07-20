@@ -8,6 +8,14 @@
   initial-value: small;
 }
 
+/* The "<length>" syntax forces "--root-inline-size" to be converted to an absolute length when a value is assigned to it, locking the value down at that point. */
+/* Without @property, "--root-inline-size" would be untyped and would keep "cqi" as a relative value and would only be resolved at the call site against the nearest container ancestor. */
+@property --root-inline-size {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
+
 @layer defaults {
   :root {
     /* adapted from tailwind and simplified/rounded: https://tailwindcss.com/docs/backgroundcolor */
@@ -43,6 +51,11 @@
     scrollbar-width: thin;
     container-name: root;
     container-type: inline-size;
+  }
+
+  body {
+    /* --root-inline-size becomes a value and locks down 100cqi of root tag even when nested further down */
+    --root-inline-size: 100cqi;
   }
 
   .page {
@@ -104,7 +117,8 @@
   }
 
   .container--full-bleed {
-    margin-inline: calc(-50cqi + 50%);
+    /* -50cqi = --root-inline-size * -1/2 of root element, regardless of nesting. */
+    margin-inline: calc(-0.5 * var(--root-inline-size) + 50%);
   }
 
   .code {
