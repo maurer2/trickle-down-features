@@ -1,0 +1,15 @@
+minimumReleaseAge: 10080 # 7 days
+minimumReleaseAgeExcludePrune: true # drop entries from minimumReleaseAgeExclude upon install if they are old enough
+blockExoticSubdeps: true # no git branch as package url
+
+supportedArchitectures:
+  cpu:
+    - arm64
+    - x64
+  os:
+    - darwin
+    - linux
+    - win32
+
+allowBuilds:
+  esbuild: true # vite
