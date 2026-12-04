@@ -20,7 +20,12 @@
     </div>
   </header>
   <main class="container--constrained">
-    <h2 class="content-title" id="content-title">{@render pageTitle()}</h2>
+    <h2
+      class="content-title"
+      id="content-title"
+    >
+      {@render pageTitle()}
+    </h2>
     {@render pageContent()}
     <GoBackLink />
   </main>

@@ -1,9 +1,0 @@
-*/devcontainer.json
-.editorconfig
-.gitignore
-.nvmrc
-.prettierignore
-.gitkeep
-pnpm-lock.yaml
-README.md
-*.svg

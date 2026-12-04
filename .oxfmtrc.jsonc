@@ -1,0 +1,21 @@
+{
+  // https://github.com/sveltejs/svelte/pull/19409
+  "$schema": "https://unpkg.com/oxfmt@0.80.0/configuration_schema.json",
+  "svelte": true,
+  "semi": true,
+  "singleQuote": true,
+  "singleAttributePerLine": true,
+  "trailingComma": "all",
+  "sortPackageJson": {
+    "sortScripts": true,
+  },
+
+  "ignorePatterns": [
+    ".devcontainer/**",
+    "dist/**",
+    "index.html",
+    "pnpm-lock.yaml",
+    "public/**",
+    "README.md",
+  ],
+}

@@ -8,17 +8,51 @@
     Examples
   {/snippet}
   {#snippet pageContent()}
-    <ul class="links" aria-labelledby="page-title">
-      <li><Link target="#/justify-self" class="link">justify-self</Link></li>
-      <li><Link target="#/align-self" class="link">align-self</Link></li>
+    <ul
+      class="links"
+      aria-labelledby="page-title"
+    >
       <li>
-        <Link target="#/place-self" class="link" aria-disabled>place-self</Link>
+        <Link
+          target="#/justify-self"
+          class="link"
+        >
+          justify-self
+        </Link>
       </li>
       <li>
-        <Link target="#/justify-items" class="link" aria-disabled>justify-items</Link>
+        <Link
+          target="#/align-self"
+          class="link"
+        >
+          align-self
+        </Link>
       </li>
       <li>
-        <Link target="#/align-content" class="link">align-content</Link>
+        <Link
+          target="#/place-self"
+          class="link"
+          aria-disabled
+        >
+          place-self
+        </Link>
+      </li>
+      <li>
+        <Link
+          target="#/justify-items"
+          class="link"
+          aria-disabled
+        >
+          justify-items
+        </Link>
+      </li>
+      <li>
+        <Link
+          target="#/align-content"
+          class="link"
+        >
+          align-content
+        </Link>
       </li>
     </ul>
   {/snippet}

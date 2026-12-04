@@ -39,25 +39,34 @@
     <article>
       <section class="main-section">
         <h3 class="headline">Examples</h3>
-        <div class="example" style="--align-content: {selectedOption?.[0] ?? 'normal'}">
+        <div
+          class="example"
+          style="--align-content: {selectedOption?.[0] ?? 'normal'}"
+        >
           <figure class="example-wrapper">
-            <figcaption class="example-headline" id="example-1-title">
+            <figcaption
+              class="example-headline"
+              id="example-1-title"
+            >
               Table cells (<code class="code">&lt;th&gt;</code> and
               <code class="code">&lt;td&gt;</code>)
             </figcaption>
             <div class="scroll-inline-container">
               <div class="table-wrapper">
                 <!-- https://www.w3.org/WAI/tutorials/tables/caption-summary/ -->
-                <table aria-labelledby="example-1-title" class="table">
+                <table
+                  aria-labelledby="example-1-title"
+                  class="table"
+                >
                   <thead>
                     <tr>
                       <th scope="col">Column 1 header</th>
-                      <th scope="col"
-                        >Column 2 header <p>
+                      <th scope="col">
+                        Column 2 header <p>
                           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod
                           tempor incidunt ut labore et dolore magna aliqua.
-                        </p></th
-                      >
+                        </p>
+                      </th>
                       <th scope="col">Column 3 header</th>
                     </tr>
                   </thead>
@@ -65,12 +74,12 @@
                     <tr>
                       <th scope="row">Row 1 header</th>
                       <td>Column 2</td>
-                      <td
-                        >Column 3 <p>
+                      <td>
+                        Column 3 <p>
                           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod
                           tempor incidunt ut labore et dolore magna aliqua.
-                        </p></td
-                      >
+                        </p>
+                      </td>
                     </tr>
                   </tbody>
                 </table>
@@ -84,8 +93,10 @@
         <div id="use-case-1">
           <h4>
             Horizontal list with labels of of varying sizes inside columns of equal height (<code
-              class="code">ul&gt;li&gt;a/button</code
-            >)
+              class="code"
+            >
+              ul&gt;li&gt;a/button
+            </code>)
           </h4>
           <div class="example-component">
             <HorizontalListExample />
@@ -94,16 +105,16 @@
             <li>
               <code class="code">li</code> elements can be set to
               <code class="code">display:contents</code>
-              and don't need to be a made flex containers in order to use align-content to vertically
-              centre the <code class="code">&lt;a&gt;</code>/
+              and don't need to be a made flex containers in order to use align-content to
+              vertically centre the <code class="code">&lt;a&gt;</code>/
               <code class="code">&lt;button&gt;</code> elements inside
             </li>
             <li>
               The <code class="code">&lt;a&gt;</code> or
               <code class="code">&lt;button&gt;</code> elements can be simple block-elements, so no
               disabling of unwanted flexbox behavior (i.e.<code class="code">flex-grow</code>
-              being disabled by default) is necessary. Content but can still be vertically centred by
-              using
+              being disabled by default) is necessary. Content but can still be vertically centred
+              by using
               <code class="code">align-content</code>
             </li>
           </ul>

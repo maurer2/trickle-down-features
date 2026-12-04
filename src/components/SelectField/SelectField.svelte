@@ -13,7 +13,12 @@
 </script>
 
 <form class="form">
-  <label for={uid} class="label">{label}</label>
+  <label
+    for={uid}
+    class="label"
+  >
+    {label}
+  </label>
   <select
     bind:value={
       () => selectedOption?.[0],

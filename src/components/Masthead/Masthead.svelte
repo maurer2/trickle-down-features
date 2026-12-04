@@ -12,9 +12,12 @@
 
 <div class="masthead">
   <h1 class="page-title">Trickle Down Features</h1>
-  <Link linkClass="link-inverted" target="https://github.com/maurer2/trickle-down-features"
-    >Go back to Readme</Link
+  <Link
+    linkClass="link-inverted"
+    target="https://github.com/maurer2/trickle-down-features"
   >
+    Go back to Readme
+  </Link>
   {#if filters}
     <search class="filters">
       {@render filters()}

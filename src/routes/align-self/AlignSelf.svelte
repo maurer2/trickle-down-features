@@ -40,12 +40,18 @@
     <article>
       <section class="main-section">
         <h3 class="headline">Examples</h3>
-        <div class="example" style="--align-self: {selectedOption?.[0] ?? 'auto'}">
+        <div
+          class="example"
+          style="--align-self: {selectedOption?.[0] ?? 'auto'}"
+        >
           <h4 class="example-headline">
             Absolute positioned child elements inside relative positioned parent
           </h4>
           <div class="example-wrapper">
-            <Example parentClass="parent1" childClass="child1">
+            <Example
+              parentClass="parent1"
+              childClass="child1"
+            >
               {#snippet title()}
                 With non-"auto" value for inset/inset-inline
               {/snippet}
@@ -55,7 +61,10 @@
             </Example>
           </div>
           <div class="example-wrapper">
-            <Example parentClass="parent2" childClass="child2">
+            <Example
+              parentClass="parent2"
+              childClass="child2"
+            >
               {#snippet title()}
                 With non-auto value for inset
               {/snippet}

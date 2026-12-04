@@ -39,10 +39,16 @@
     <article>
       <section class="main-section">
         <h3 class="headline">Examples</h3>
-        <div class="example" style="--justify-self: {selectedOption?.[0] ?? 'auto'}">
+        <div
+          class="example"
+          style="--justify-self: {selectedOption?.[0] ?? 'auto'}"
+        >
           <h4 class="example-headline">Block elements (not supported in Firefox and Safari)</h4>
           <div class="example-wrapper">
-            <Example parentClass="parent1" childClass="child1">
+            <Example
+              parentClass="parent1"
+              childClass="child1"
+            >
               {#snippet title()}
                 With explicit inline size
               {/snippet}
@@ -52,7 +58,10 @@
             </Example>
           </div>
           <div class="example-wrapper">
-            <Example parentClass="parent2" childClass="child2">
+            <Example
+              parentClass="parent2"
+              childClass="child2"
+            >
               {#snippet title()}
                 Without explicit inline size (child shrinks to max-content)
               {/snippet}
@@ -62,10 +71,16 @@
             </Example>
           </div>
         </div>
-        <div class="example" style="--justify-self: {selectedOption?.[0] ?? 'auto'}">
+        <div
+          class="example"
+          style="--justify-self: {selectedOption?.[0] ?? 'auto'}"
+        >
           <h4 class="example-headline">Absolute positioned elements</h4>
           <div class="example-wrapper">
-            <Example parentClass="parent3" childClass="child3">
+            <Example
+              parentClass="parent3"
+              childClass="child3"
+            >
               {#snippet title()}
                 With non-"auto" value for inset/inset-inline
               {/snippet}
@@ -83,7 +98,10 @@
           <div class="example-component">
             <Box />
           </div>
-          <ul class="text-list" aria-label="Benefits">
+          <ul
+            class="text-list"
+            aria-label="Benefits"
+          >
             <li>
               The container element doesn't need to be a flex-container and no unwanted default
               flexbox behavior needs to be overridden (i.e.<code class="code">flex-grow</code>
@@ -91,9 +109,9 @@
             </li>
             <li>
               Inline margins can still be used to move container out of alignment, for example when
-              centred as auto-margins are not used for alignment, e.g no <code class="code"
-                >margin-inline: auto</code
-              >.
+              centred as auto-margins are not used for alignment, e.g no <code class="code">
+                margin-inline: auto
+              </code>.
             </li>
           </ul>
         </div>

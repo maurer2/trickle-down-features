@@ -3,7 +3,12 @@
 </script>
 
 <div class="container">
-  <Link target="#/justify-self" linkClass="link">Call to action</Link>
+  <Link
+    target="#/justify-self"
+    linkClass="link"
+  >
+    Call to action
+  </Link>
 </div>
 
 <style>

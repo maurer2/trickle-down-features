@@ -26,8 +26,8 @@
   class="link {linkClass}"
   {...htmlAttributes}
 >
-  {@render children()}</a
->
+  {@render children()}
+</a>
 
 <style>
   .link {

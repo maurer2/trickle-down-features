@@ -2,20 +2,47 @@
   import Link from '../../../../components/Link/Link.svelte';
 </script>
 
-<ul class="links" aria-label="Example horizontal list">
+<ul
+  class="links"
+  aria-label="Example horizontal list"
+>
   <li>
-    <Link target="#/place-self" linkClass="link">A long label that wraps to multiple lines</Link>
-  </li>
-  <li>
-    <Link target="#/place-self" linkClass="link">A somewhat shorter label</Link>
-  </li>
-  <li>
-    <Link target="#/place-self" linkClass="link">An even shorter label</Link>
-  </li>
-  <li>
-    <Link target="#/place-self" linkClass="link" aria-label="A label">
-      <span class="icon" aria-hidden="true">&#127991;</span></Link
+    <Link
+      target="#/place-self"
+      linkClass="link"
     >
+      A long label that wraps to multiple lines
+    </Link>
+  </li>
+  <li>
+    <Link
+      target="#/place-self"
+      linkClass="link"
+    >
+      A somewhat shorter label
+    </Link>
+  </li>
+  <li>
+    <Link
+      target="#/place-self"
+      linkClass="link"
+    >
+      An even shorter label
+    </Link>
+  </li>
+  <li>
+    <Link
+      target="#/place-self"
+      linkClass="link"
+      aria-label="A label"
+    >
+      <span
+        class="icon"
+        aria-hidden="true"
+      >
+        &#127991;
+      </span>
+    </Link>
   </li>
 </ul>
 
